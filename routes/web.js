@@ -1,7 +1,7 @@
 const express = require('express')
-const authController = require('../controllers/authcontroller')
-const TeacherController = require('../controllers/teacherController')
+const TeacherController = require('../controllers/teacherController');
 const route = express.Router()
+const authController = require('../controllers/AuthController');
 const auth = require ('../middleware/auth')
 const StudentController = require('../controllers/studentController')
 
