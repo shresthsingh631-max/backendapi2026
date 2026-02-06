@@ -1,17 +1,18 @@
 const express = require('express')
 const TeacherController = require('../controllers/teacherController');
 const route = express.Router()
-const authController = require('../controllers/AuthController');
+
 const auth = require ('../middleware/auth')
-const StudentController = require('../controllers/studentController')
+const StudentController = require('../controllers/studentController');
+const AuthController = require('../controllers/authcontroller');
 
 
 
 
 
 
-route.post('/login',authController.login)
-route.post('/register',authController.register)
+route.post('/login',AuthController.login)
+route.post('/register',AuthController.register)
 
 
 route.post("/add-result",auth, TeacherController.addResult)
